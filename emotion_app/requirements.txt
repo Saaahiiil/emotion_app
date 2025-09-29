@@ -1,0 +1,4 @@
+streamlit
+text2emotion
+nltk
+emoji==1.7
